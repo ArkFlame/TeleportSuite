@@ -1,0 +1,71 @@
+name: TeleportSuite
+version: 1.0.0
+main: com.arkflame.teleportsuite.TeleportSuite
+author: ArkFlame Development
+api-version: 1.13
+softdepend: [Vault, PlaceholderAPI]
+description: A complete and modern player teleportation system.
+
+commands:
+  tpa:
+    description: Request to teleport to a player.
+    usage: /<command> <player>
+  tpahere:
+    description: Request a player to teleport to you.
+    usage: /<command> <player>
+  tpaccept:
+    description: Accept a teleport request.
+    usage: /<command> [player]
+    aliases: [tpyes]
+  tpdeny:
+    description: Deny a teleport request.
+    usage: /<command> [player]
+    aliases: [tpno]
+  tptoggle:
+    description: Toggle receiving teleport requests.
+    usage: /<command>
+  tp:
+    description: Force-teleport to a player or a player to another.
+    usage: /<command> <player> [target]
+  tphere:
+    description: Force-teleport a player to you.
+    usage: /<command> <player>
+  teleportsuite:
+    description: Main command for TeleportSuite.
+    usage: /<command> reload
+    aliases: [tps]
+
+permissions:
+  teleportsuite.tpa:
+    description: Allows using the /tpa command.
+    default: true
+  teleportsuite.tpahere:
+    description: Allows using the /tpahere command.
+    default: true
+  teleportsuite.tpaccept:
+    description: Allows using the /tpaccept command.
+    default: true
+  teleportsuite.tpdeny:
+    description: Allows using the /tpdeny command.
+    default: true
+  teleportsuite.tptoggle:
+    description: Allows using the /tptoggle command.
+    default: true
+  teleportsuite.admin.tp:
+    description: Allows using the /tp command.
+    default: op
+  teleportsuite.admin.tphere:
+    description: Allows using the /tphere command.
+    default: op
+  teleportsuite.admin.reload:
+    description: Allows reloading the plugin.
+    default: op
+  teleportsuite.bypass.cooldown:
+    description: Bypasses the request sending cooldown.
+    default: op
+  teleportsuite.bypass.warmup:
+    description: Bypasses the teleport warmup.
+    default: op
+  teleportsuite.bypass.cost:
+    description: Bypasses the teleport request cost.
+    default: op

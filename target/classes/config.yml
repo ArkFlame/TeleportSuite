@@ -1,0 +1,34 @@
+# TeleportSuite Configuration File by ArkFlame Development
+
+# General settings for teleport requests.
+requests:
+  # Time in seconds before a teleport request expires.
+  timeout: 60
+  # Time in seconds a player must wait before sending another TPA request.
+  cooldown: 10
+
+# Settings for the teleport itself, after a request is accepted.
+teleport:
+  # Time in seconds a player must stand still before teleporting. Set to 0 to disable.
+  warmup: 3
+  # If true, teleporting will be cancelled if the player moves during the warmup.
+  cancel-on-move: true
+  # If true, teleporting will be cancelled if the player takes damage during the warmup.
+  cancel-on-damage: true
+
+# Economy settings (Requires Vault)
+economy:
+  # Enable or disable economy features.
+  enabled: true
+  # The cost to send a /tpa request.
+  tpa-cost: 10.0
+  # The cost to send a /tpahere request.
+  tpahere-cost: 10.0
+
+# Sound effects for different events. Use sound names from your server version.
+# A good list can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+# For 1.8 use legacy sounds like "NOTE_PLING", for 1.9+ use "BLOCK_NOTE_PLING" or "ENTITY_PLAYER_LEVELUP".
+sounds:
+  request-sent: "NOTE_PLING"
+  request-received: "ORB_PICKUP"
+  teleport-success: "ENDERMAN_TELEPORT"
